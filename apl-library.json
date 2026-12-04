@@ -1,0 +1,20 @@
+{
+  "name": "posthog",
+  "package": "posthog",
+  "version": "1.0.0",
+  "title": "مكتبة posthog — تحليلات_المنتج_وتتبّع_الأحداث للغة APL",
+  "description": "تحليلات_المنتج_وتتبّع_الأحداث. كلمات عربية للغة APL تلف حزمة posthog.",
+  "entry": "posthog_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "posthog"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "posthog"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-posthog"
+}
